@@ -1,0 +1,26 @@
+@use "variables";
+
+
+@mixin mandos{
+
+     display: grid;
+     justify-content: center;
+     align-items: center;
+
+
+}
+.fixed{
+    @include mandos;
+
+}
+
+
+.xboxcristal{
+      @include mandos;
+
+    
+
+}
+   .footer_title{
+    width: 100%;
+   }

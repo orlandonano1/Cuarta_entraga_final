@@ -1,0 +1,11 @@
+@mixin piedepagina{
+
+    background-color: #878f9d;
+    text-align: center;
+    
+
+}
+
+footer{
+    @include piedepagina;
+}

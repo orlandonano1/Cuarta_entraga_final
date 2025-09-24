@@ -1,0 +1,60 @@
+
+@use "variables";
+
+@mixin encabezado {
+  
+  
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  align-self:flex-start;
+  background: linear-gradient(90deg,variables.$magenta, blue);
+  background-size: 200% 200%;
+  animation: gradientAnimation 5s infinite alternate;
+  
+  
+}
+
+@mixin  navbarra {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    background-color: #3b4252;
+    align-items: center;
+    
+}
+
+
+
+
+
+
+header{
+    position: sticky;
+    top: 0rem;
+    left: 0rem;
+
+    .titulo{
+        @include encabezado;
+    }
+
+    nav{
+        @include navbarra;
+    }
+
+    
+}
+
+
+
+
+
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 100% 50%;}
+
+}
